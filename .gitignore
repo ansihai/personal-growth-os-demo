@@ -1,0 +1,26 @@
+# 本地密钥与配置（绝对不能提交）
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 运行期生成的个人数据
+data/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 本机专用快捷启动脚本
+Start Personal Growth OS.bat
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
